@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LogiCore.Api/LogiCore.Api.csproj" />
+  <Project Path="LogiCore/LogiCore.csproj" />
+</Solution>
