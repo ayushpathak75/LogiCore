@@ -28,5 +28,10 @@ namespace LogiCore.Api.Controllers
         {
             return Ok(_context.Customers.ToList());
         }
+        [HttpGet]
+        public IActionResult testAPI()
+        {
+            return Ok("API is working");
+        }
     }
 }
